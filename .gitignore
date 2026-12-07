@@ -1,0 +1,42 @@
+# Local data: download from Olist and generate processed exports locally.
+/data/raw/
+/data/processed/
+/data/*.csv
+/data/**/*.csv
+*.sqlite
+*.sqlite3
+*.db
+
+# Private configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Python / Conda / notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+.conda/
+
+# IDE and OS artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary exports / logs
+*.log
+*.tmp
+~$*
+power bi/Last_Mile_Delivery_Analytics.pbix
